@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: block;
+    text-align: center;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin: 0 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url('https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg') center/cover;
+    position: relative;
+    display: block;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero-title {
+    font-size: 4em;
+    margin: 0;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+/* Sections */
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    color: #8B4513;
+}
+
+.section p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Welcome Section */
+.welcome-section {
+    background: #f9f9f9;
+}
+
+/* Image Section */
+.image-section {
+    height: 400px;
+    background: url('https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg') center/cover;
+    position: relative;
+    display: block;
+}
+
+.image-content {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+}
+
+.image-content h3 {
+    font-size: 1.5em;
+    margin: 0;
+    letter-spacing: 1px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 30px;
+}
+
+/* Story Section */
+.story-section {
+    background: white;
+}
+
+/* Badge Section */
+.badge-section {
+    height: 500px;
+    background: url('https://images.pexels.com/photos/851555/pexels-photo-851555.jpeg') center/cover;
+    position: relative;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    border: 3px solid #8B4513;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    display: block;
+}
+
+.badge-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.badge-content h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #8B4513;
+    letter-spacing: 1px;
+}
+
+.badge-content p {
+    margin: 10px 0 0;
+    font-size: 14px;
+    color: #8B4513;
+}
+
+/* Vision Section */
+.vision-section {
+    background: #f9f9f9;
+}
+
+/* Map Section */
+.map-section {
+    height: 400px;
+    position: relative;
+}
+
+.map-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.map-overlay {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    z-index: 100;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.map-content h3 {
+    margin: 0 0 15px;
+    font-size: 1.2em;
+    color: #8B4513;
+    letter-spacing: 1px;
+}
+
+.map-content p {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Footer */
+.footer {
+    background: #2c2c2c;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.footer-content h3 {
+    margin: 0 0 30px;
+    font-size: 1.2em;
+    letter-spacing: 1px;
+    color: #8B4513;
+}
+
+.hours p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.contact-info {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.contact-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #999;
+}
